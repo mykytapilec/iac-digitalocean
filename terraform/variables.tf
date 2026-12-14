@@ -3,3 +3,9 @@ variable "digitalocean_token" {
   type        = string
   sensitive   = true
 }
+
+variable "create_droplet" {
+  description = "Whether to create the DigitalOcean Droplet"
+  type        = bool
+  default     = false
+}
