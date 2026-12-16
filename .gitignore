@@ -27,3 +27,6 @@ id_ed25519
 # System files
 .DS_Store
 Thumbs.db
+
+# Ansible
+ansible/inventory.ini
